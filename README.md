@@ -28,4 +28,4 @@ An interactive web security sandbox featuring three hands-on labs. Each lab demo
 
 ## Live Website
 
-Coming soon.
+https://tamer-moh2003.github.io/Final-Project-Interactive-Web-Security-Sandbox/
